@@ -42,7 +42,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 - [CarteVisite.io](https://cartevisite.io) - Business card maker in French, aimed at Francophone professionals in the MENA region. / *أداة باللغة الفرنسية لتصميم بطاقات العمل مع رموز QR.*
 - [Cv4free](https://cv4free.com) - Free Arabic CV builder with ATS-readable PDFs and full right-to-left support. / *منشئ سير ذاتية عربي مجاني بقوالب متوافقة مع أنظمة ATS.*
 
-   ## 💻 Development & Open Source
+##  💻 Development & Open Source
 
 *Libraries, APIs, and frameworks to help developers build Arabic-supported software.*
 
